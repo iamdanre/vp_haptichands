@@ -14,7 +14,10 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { ref, onMounted } from 'vue'
+import AOS from 'aos'
+import 'aos/dist/aos.css'
+
 import SidebarNav from './components/SidebarNav.vue'
 import MenuToggle from './components/MenuToggle.vue'
 import MastheadSection from './components/MastheadSection.vue'
@@ -27,4 +30,8 @@ import FooterSection from './components/FooterSection.vue'
 import ScrollToTop from './components/ScrollToTop.vue'
 
 const sidebarOpen = ref(false)
+
+onMounted(() => {
+  AOS.init()
+})
 </script>

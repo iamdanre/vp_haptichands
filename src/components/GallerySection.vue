@@ -1,13 +1,20 @@
 <template>
   <section id="portfolio" class="py-30">
     <div class="container mx-auto px-4">
-      <div class="text-center mb-10">
+      <div class="text-center mb-10" data-aos="zoom-in-down">
         <h2 class="text-5xl font-bold mb-5">Gallery</h2>
       </div>
 
       <!-- Images row -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div v-for="img in images" :key="img.src" class="overflow-hidden rounded-xl shadow">
+        <div
+          v-for="img in images"
+          :key="img.src"
+          class="overflow-hidden rounded-xl shadow"
+          data-aos="fade-up"
+          data-aos-anchor-placement="top-bottom"
+          data-aos-duration="1000"
+        >
           <img
             loading="lazy"
             class="w-full h-full object-cover min-h-[200px]"
@@ -19,7 +26,14 @@
 
       <!-- Videos row -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
-        <div v-for="vid in videos" :key="vid" class="rounded-xl shadow overflow-hidden">
+        <div
+          v-for="vid in videos"
+          :key="vid"
+          class="rounded-xl shadow overflow-hidden"
+          data-aos="fade-up"
+          data-aos-anchor-placement="center-bottom"
+          data-aos-duration="1000"
+        >
           <video class="w-full block" autoplay loop muted playsinline>
             <source :src="vid" type="video/mp4" />
           </video>

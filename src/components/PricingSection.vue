@@ -24,14 +24,14 @@
             <!-- Splash -->
             <tr
               class="cursor-pointer hover:bg-gray-50 transition-colors"
-              :aria-expanded="openRow === 'splash' ? 'true' : 'false'"
+              :aria-expanded="openRows.has('splash') ? 'true' : 'false'"
               @click="toggleRow('splash')"
             >
               <td class="py-3 px-4">
                 <div class="flex items-center">
                   <i
                     class="rotate-icon mr-2 text-brand text-sm"
-                    :class="openRow === 'splash' ? 'rotate-90' : ''"
+                    :class="openRows.has('splash') ? 'rotate-90' : ''"
                     >&#9654;</i
                   >
                   <div>
@@ -43,7 +43,7 @@
               <td class="py-3 px-4">30 minutes<br />Once a week</td>
               <td class="py-3 px-4">N$500.00</td>
             </tr>
-            <tr v-if="openRow === 'splash'">
+            <tr v-if="openRows.has('splash')">
               <td colspan="3" class="px-12 py-3">
                 <ul class="list-disc text-sm text-gray-500 space-y-1">
                   <li>For babies 7 months up to 3 years old.</li>
@@ -56,14 +56,14 @@
             <!-- Group swimming -->
             <tr
               class="cursor-pointer hover:bg-gray-50 transition-colors"
-              :aria-expanded="openRow === 'group' ? 'true' : 'false'"
+              :aria-expanded="openRows.has('group') ? 'true' : 'false'"
               @click="toggleRow('group')"
             >
               <td class="py-3 px-4">
                 <div class="flex items-center">
                   <i
                     class="rotate-icon mr-2 text-brand text-sm"
-                    :class="openRow === 'group' ? 'rotate-90' : ''"
+                    :class="openRows.has('group') ? 'rotate-90' : ''"
                     >&#9654;</i
                   >
                   <div>
@@ -75,7 +75,7 @@
               <td class="py-3 px-4">30 minutes<br />Once a week</td>
               <td class="py-3 px-4">N$600.00</td>
             </tr>
-            <tr v-if="openRow === 'group'">
+            <tr v-if="openRows.has('group')">
               <td colspan="3" class="px-12 py-3">
                 <ul class="list-disc text-sm text-gray-500 space-y-1">
                   <li>Structured group session for children generally aged 3 years and older.</li>
@@ -114,10 +114,14 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
-const openRow = ref(null)
+import { reactive } from 'vue'
+const openRows = reactive(new Set(['splash', 'group']))
 function toggleRow(id) {
-  openRow.value = openRow.value === id ? null : id
+  if (openRows.has(id)) {
+    openRows.delete(id)
+  } else {
+    openRows.add(id)
+  }
 }
 </script>
 

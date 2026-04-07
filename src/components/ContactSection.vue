@@ -6,7 +6,10 @@
 
       <div class="flex justify-center">
         <div class="w-full max-w-md">
-          <div class="bg-white text-gray-800 rounded-2xl shadow-xl overflow-hidden">
+          <div
+            class="bg-white text-gray-800 rounded-2xl shadow-xl overflow-hidden"
+            data-aos="zoom-in-up"
+          >
             <img class="w-full h-[350px] object-cover object-top" src="/img/sole.webp" alt="Solé" />
             <div class="p-8">
               <h3 class="text-2xl font-bold mb-2">Solé</h3>

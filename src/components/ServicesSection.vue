@@ -1,11 +1,16 @@
 <template>
   <section id="services" class="py-30 bg-brand text-white text-center">
     <div class="container mx-auto px-4">
-      <div class="mb-10">
+      <div class="mb-10" data-aos="zoom-in-down">
         <h2 class="text-5xl font-bold mb-5">What We Offer</h2>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-        <div v-for="service in services" :key="service.title" class="flex flex-col items-center">
+        <div
+          v-for="service in services"
+          :key="service.title"
+          class="flex flex-col items-center"
+          data-aos="zoom-in-up"
+        >
           <span class="service-icon rounded-full mx-auto mb-3">
             <i :class="service.icon"></i>
           </span>
