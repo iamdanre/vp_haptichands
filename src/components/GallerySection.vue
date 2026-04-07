@@ -32,7 +32,7 @@
 <script setup>
 const images = [
   { src: "/img/limbo.jpg", alt: "Boy crawling under limbo pole." },
-  { src: "/img/IMG_7875.jpeg", alt: "Instructor helping child align hand onto hand print." },
+  { src: "/img/IMG_7875.webp", alt: "Instructor helping child align hand onto hand print." },
   { src: "/img/IMG_0529.jpg", alt: "Baby smiling in swimming pool." },
   { src: "/img/draw.jpg", alt: "Boy painting while balancing on exercise ball." },
 ];

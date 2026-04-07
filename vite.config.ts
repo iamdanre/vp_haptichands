@@ -8,7 +8,18 @@ export default defineConfig({
   },
   plugins: [vue(), tailwindcss()],
   build: {
+    target: "esnext",
     minify: "terser",
+    terserOptions: {
+      compress: {
+        drop_console: true,
+        drop_debugger: true,
+        passes: 2,
+      },
+      format: {
+        comments: false,
+      },
+    },
     cssMinify: true,
     outDir: "dist",
     assetsInlineLimit: 0,
