@@ -9,6 +9,6 @@
 </template>
 
 <script setup>
-defineProps({ isOpen: Boolean });
-defineEmits(["toggle"]);
+defineProps({ isOpen: Boolean })
+defineEmits(['toggle'])
 </script>

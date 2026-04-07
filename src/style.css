@@ -1,11 +1,9 @@
-@import "tailwindcss";
-
-@theme {
+:root {
   --color-brand: #00a8cc;
   --color-brand-dark: #007791;
   --color-accent: #ffb700;
   --color-accent-dark: #cc9200;
-  --font-sans: "Source Sans Pro", system-ui, sans-serif;
+  --font-sans: 'Source Sans Pro', system-ui, sans-serif;
 }
 
 /* Smooth scrolling */
@@ -22,7 +20,7 @@ body {
 .masthead-bg {
   background:
     linear-gradient(90deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.1) 100%),
-    url("/img/main.webp");
+    url('/img/main.webp');
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -94,7 +92,7 @@ body {
   transition: transform 0.3s ease;
   display: inline-block;
 }
-tr[aria-expanded="true"] .rotate-icon {
+tr[aria-expanded='true'] .rotate-icon {
   transform: rotate(90deg);
 }
 

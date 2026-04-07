@@ -23,20 +23,20 @@
 </template>
 
 <script setup>
-defineProps({ isOpen: Boolean });
-const emit = defineEmits(["toggle"]);
+defineProps({ isOpen: Boolean })
+const emit = defineEmits(['toggle'])
 
 const navItems = [
-  { href: "#about", label: "About" },
-  { href: "#services", label: "What We Offer" },
-  { href: "#portfolio", label: "Gallery" },
-  { href: "#pricing", label: "Pricing" },
-  { href: "#contact", label: "Contact" },
-];
+  { href: '#about', label: 'About' },
+  { href: '#services', label: 'What We Offer' },
+  { href: '#portfolio', label: 'Gallery' },
+  { href: '#pricing', label: 'Pricing' },
+  { href: '#contact', label: 'Contact' },
+]
 
 function closeSidebar(hash) {
-  emit("toggle");
-  const el = document.querySelector(hash);
-  if (el) el.scrollIntoView({ behavior: "smooth" });
+  emit('toggle')
+  const el = document.querySelector(hash)
+  if (el) el.scrollIntoView({ behavior: 'smooth' })
 }
 </script>

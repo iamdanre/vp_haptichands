@@ -40,7 +40,7 @@
 
 <script setup>
 function scrollTo(hash) {
-  const el = document.querySelector(hash);
-  if (el) el.scrollIntoView({ behavior: "smooth" });
+  const el = document.querySelector(hash)
+  if (el) el.scrollIntoView({ behavior: 'smooth' })
 }
 </script>

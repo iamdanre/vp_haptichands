@@ -114,10 +114,10 @@
 </template>
 
 <script setup>
-import { ref } from "vue";
-const openRow = ref(null);
+import { ref } from 'vue'
+const openRow = ref(null)
 function toggleRow(id) {
-  openRow.value = openRow.value === id ? null : id;
+  openRow.value = openRow.value === id ? null : id
 }
 </script>
 

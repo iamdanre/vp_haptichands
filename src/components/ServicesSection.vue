@@ -29,39 +29,39 @@
 <script setup>
 const services = [
   {
-    icon: "fas fa-swimmer",
-    title: "Swimming Lessons",
+    icon: 'fas fa-swimmer',
+    title: 'Swimming Lessons',
     description:
-      "Development of swimming skills for ages ranging between 7 months to 13 years. Basic to advanced aquatic skills depending on age and requirements. Parents/Guardians may climb in pool.",
+      'Development of swimming skills for ages ranging between 7 months to 13 years. Basic to advanced aquatic skills depending on age and requirements. Parents/Guardians may climb in pool.',
   },
   {
-    icon: "fas fa-baby",
-    title: "Baby Stimulation Lessons",
+    icon: 'fas fa-baby',
+    title: 'Baby Stimulation Lessons',
     description:
-      "Stimulating exercises to enhance development, both gross motor and fine motor activities. Only until the child can walk.",
+      'Stimulating exercises to enhance development, both gross motor and fine motor activities. Only until the child can walk.',
   },
   {
-    icon: "fas fa-walking",
-    title: "Movement Lessons",
+    icon: 'fas fa-walking',
+    title: 'Movement Lessons',
     description:
-      "Balance, rhythm and timing, locomotion, coordination, ball skills and spatial orientation. Starts when the child can walk until 13 years of age.",
+      'Balance, rhythm and timing, locomotion, coordination, ball skills and spatial orientation. Starts when the child can walk until 13 years of age.',
   },
   {
-    icon: "icon-social-dribbble",
-    title: "Wellness Lessons",
+    icon: 'icon-social-dribbble',
+    title: 'Wellness Lessons',
     description:
-      "Focuses on certain sport skills and is more fitness orientated. Examples include hockey drills, soccer, rugby, etc. Ages 6 to 13.",
+      'Focuses on certain sport skills and is more fitness orientated. Examples include hockey drills, soccer, rugby, etc. Ages 6 to 13.',
   },
   {
-    icon: "fas fa-graduation-cap",
-    title: "Remedial Lessons",
+    icon: 'fas fa-graduation-cap',
+    title: 'Remedial Lessons',
     description:
       "Addresses physical challenges of gross motor movements to ensure readiness for school and improve school performance. Focuses on children's individual and specific needs.",
   },
-];
+]
 
 function scrollTo(hash) {
-  const el = document.querySelector(hash);
-  if (el) el.scrollIntoView({ behavior: "smooth" });
+  const el = document.querySelector(hash)
+  if (el) el.scrollIntoView({ behavior: 'smooth' })
 }
 </script>

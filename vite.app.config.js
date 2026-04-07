@@ -1,12 +1,12 @@
-import { defineConfig } from "vite-plus";
-import vue from "@vitejs/plugin-vue";
-import tailwindcss from "@tailwindcss/vite";
+import { defineConfig } from 'vite-plus'
+import vue from '@vitejs/plugin-vue'
+import UnoCSS from 'unocss/vite'
 
 export default defineConfig({
-  plugins: [vue(), tailwindcss()],
+  plugins: [vue(), UnoCSS()],
   build: {
-    target: "esnext",
-    minify: "terser",
+    target: 'esnext',
+    minify: 'terser',
     terserOptions: {
       compress: {
         drop_console: true,
@@ -18,7 +18,7 @@ export default defineConfig({
       },
     },
     cssMinify: true,
-    outDir: "dist",
+    outDir: 'dist',
     assetsInlineLimit: 0,
   },
-});
+})
